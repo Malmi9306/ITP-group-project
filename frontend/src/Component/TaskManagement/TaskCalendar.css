@@ -1,0 +1,144 @@
+.calendar-container {
+  margin: 20px auto;
+  max-width: 500px;
+}
+
+.react-calendar {
+  width: 100%;
+  background-color: #f4faf4;  /* very light greenish-white */
+  border-radius: 12px;
+  border: none;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  font-family: 'Segoe UI', sans-serif;
+  color: #1b3a1a; /* dark green for default text */
+}
+
+.react-calendar__tile {
+  border-radius: 6px;
+  transition: background 0.3s ease, color 0.3s ease;
+  color: #1b3a1a; /* dark green text for dates */
+}
+
+/* Today highlight */
+.react-calendar__tile--now {
+  background: #3bb54a; /* brighter primary green */
+  color: white;
+  font-weight: bold;
+  box-shadow: 0 0 6px #3bb54aaa;
+}
+
+/* Active day (selected) */
+.react-calendar__tile--active {
+  background: #27632a; /* dark green */
+  color: white;
+  font-weight: bold;
+  box-shadow: 0 0 6px #27632aaa;
+}
+
+/* Hover effect */
+.react-calendar__tile:hover {
+  background: #a6d5a9; /* soft pastel green */
+  color: #1b3a1a;
+  cursor: pointer;
+}
+
+/* Accent for completed tasks (optional) */
+.task-completed-day {
+  background: #ffca28 !important; /* warm yellow */
+  color: #4e342e !important; /* dark brown text for contrast */
+  font-weight: bold;
+  border: 2px solid #ffa000;
+}
+/* Weekend days (Saturday and Sunday) */
+.react-calendar__month-view__days__day--weekend {
+  color: #d32f2f; /* red (strong, clear) */
+  font-weight: 600;
+}
+
+/* Month and year label */
+.react-calendar__navigation__label {
+  color: #2e7d32; /* medium dark green */
+  font-weight: bold;
+  font-size: 1.25rem;
+}
+
+/* Optional: Navigation arrows color */
+.react-calendar__navigation__arrow {
+  color: #2e7d32; /* match month color */
+  font-weight: bold;
+}
+
+/* Optional: Hover effect for arrows */
+.react-calendar__navigation__arrow:hover {
+  color: #1b5e20; /* darker green on hover */
+  cursor: pointer;
+}
+
+.past-day {
+  color: #a0a0a0 !important;         /* gray text */
+}
+
+/* Calendar title styling */
+.calendar-title {
+  margin: 0 0 20px 0;
+  color: #2e7d32;
+  font-size: 1.8rem;
+  font-weight: bold;
+  text-align: center;
+}
+
+/* Calendar footer with report button */
+.calendar-footer {
+  display: flex;
+  justify-content: center;
+  margin-top: 25px;
+  padding-top: 20px;
+}
+
+.report-button {
+  background: linear-gradient(135deg, #4caf50, #66bb6a);
+  color: white;
+  border: none;
+  padding: 15px 30px;
+  border-radius: 10px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 3px 10px rgba(76, 175, 80, 0.3);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 200px;
+  justify-content: center;
+}
+
+.report-button:hover {
+  background: linear-gradient(135deg, #45a049, #5cb85c);
+  transform: translateY(-3px);
+  box-shadow: 0 6px 15px rgba(76, 175, 80, 0.4);
+}
+
+.report-button:active {
+  transform: translateY(-1px);
+}
+
+/* Responsive design for calendar footer */
+@media (max-width: 768px) {
+  .calendar-title {
+    font-size: 1.5rem;
+  }
+  
+  .calendar-footer {
+    margin-top: 20px;
+    padding-top: 15px;
+  }
+  
+  .report-button {
+    width: 100%;
+    max-width: 300px;
+    padding: 12px 25px;
+    font-size: 1rem;
+  }
+}
+

@@ -1,0 +1,63 @@
+
+/* Page background */
+body {
+  background-color: #E8F5E9;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* Task display container */
+.task-card {
+  background-color: #ffffff;
+  border-left: 6px solid #2E7D32; /* 60% border accent */
+  padding: 20px;
+  margin: 20px auto;
+  max-width: 600px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+}
+
+/* Heading */
+.task-card h2 {
+  color: #2E7D32; /* 60% title color */
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+/* Labels */
+.task-card p {
+  font-size: 16px;
+  margin: 10px 0;
+  color: #333;
+}
+
+.task-card strong {
+  color: #2E7D32; /* 60% label highlight */
+}
+
+/* Action buttons */
+.task-card a,
+.task-card button {
+  background-color: #2E7D32; /* 30% button background */
+  color: white;
+  padding: 10px 16px;
+  margin-top: 12px;
+  text-decoration: none;
+  font-size: 15px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+/* Add spacing between buttons */
+.task-card a {
+  margin-right: 10px;
+}
+
+/* Hover effect */
+.task-card a:hover,
+.task-card button:hover {
+  background-color: #1B5E20; /* 10% hover effect */
+}

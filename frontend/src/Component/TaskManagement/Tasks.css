@@ -1,0 +1,129 @@
+/* Tasks.css */
+
+/* Page background */
+body {
+  background-color: #E8F5E9;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* Page title */
+h1 {
+  text-align: center;
+  color: #2E7D32; /* 60% heading */
+  font-size: 28px;
+  margin-top: 30px;
+}
+
+/* Container for tasks */
+.task-container {
+  max-width: 1000px;
+  margin: 30px auto;
+  padding: 0 20px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+/* Fallback message */
+p {
+  text-align: center;
+  font-size: 18px;
+  color: #555;
+}
+
+/* PDF-specific styles */
+@media print {
+  .task-reports-container {
+    background: white !important;
+  }
+  
+  .report-content {
+    box-shadow: none !important;
+    border: none !important;
+    padding: 0 !important;
+  }
+  
+  .no-print {
+    display: none !important;
+  }
+}
+
+/* Enhanced table styles for PDF */
+.tasks-table table {
+  font-size: 0.9rem;
+}
+
+.tasks-table th {
+  background: linear-gradient(135deg, #2E7D32, #4CAF50);
+  color: white;
+  font-weight: 600;
+  padding: 12px 8px;
+}
+
+.tasks-table td {
+  padding: 10px 8px;
+  border-color: #e0e0e0;
+}
+
+/* Green color scheme enhancements */
+.analytics-card {
+  background: linear-gradient(135deg, #2E7D32, #4CAF50);
+  color: white;
+  box-shadow: 0 4px 15px rgba(46, 125, 50, 0.3);
+}
+
+.summary-card {
+  background: linear-gradient(135deg, #f8fff9, #ffffff);
+  border-left: 4px solid #2E7D32;
+  transition: all 0.3s ease;
+}
+
+.summary-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(46, 125, 50, 0.15);
+}
+
+/* Status badges with green theme */
+.status-badge.completed {
+  background: #d4edda;
+  color: #155724;
+  border: 1px solid #c3e6cb;
+}
+
+.status-badge.pending {
+  background: #fff3cd;
+  color: #856404;
+  border: 1px solid #ffeaa7;
+}
+
+/* Chart bars with green gradient */
+.completion-bar {
+  background: linear-gradient(to top, #2E7D32, #4CAF50);
+  border-radius: 4px 4px 0 0;
+}
+
+/* Detailed report specific enhancements */
+.detailed-report .tasks-table {
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.detailed-report .tasks-table th {
+  background: linear-gradient(135deg, #2E7D32, #388E3C);
+}
+
+/* Responsive improvements for PDF */
+@media (max-width: 768px) {
+  .tasks-table {
+    font-size: 0.8rem;
+  }
+  
+  .tasks-table th,
+  .tasks-table td {
+    padding: 8px 6px;
+  }
+}

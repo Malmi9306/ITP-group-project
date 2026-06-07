@@ -1,0 +1,95 @@
+/* Container */
+.feedback-wrapper {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #0A2540; /* Base dark blue */
+  font-family: "Segoe UI", Tahoma, sans-serif;
+  padding: 2rem;
+}
+
+/* Card */
+.feedback-card {
+  background: #F4F6F8; /* Light neutral (secondary) */
+  width: 100%;
+  max-width: 480px;
+  padding: 2rem 2.5rem;
+  border-radius: 14px;
+  box-shadow: 0 8px 20px rgba(10, 37, 64, 0.2);
+  border-top: 6px solid #FACC15; /* Accent */
+}
+
+/* Title */
+.feedback-title {
+  text-align: center;
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #0A2540;
+  margin-bottom: 1.5rem;
+}
+
+/* Form Groups */
+.form-group {
+  margin-bottom: 1.2rem;
+}
+
+.form-group label {
+  display: block;
+  font-weight: 600;
+  font-size: 0.9rem;
+  margin-bottom: 0.4rem;
+  color: #0A2540;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 0.7rem 1rem;
+  border: 1px solid #E5E7EB;
+  border-radius: 8px;
+  background: white;
+  font-size: 0.95rem;
+  color: #333;
+  transition: border 0.2s ease;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: #0A2540;
+  box-shadow: 0 0 0 3px rgba(10, 37, 64, 0.15);
+}
+
+/* Error Messages */
+.error {
+  color: #dc2626;
+  font-size: 0.8rem;
+  margin-top: 0.25rem;
+}
+
+/* Submit Button */
+.feedback-btn {
+  width: 100%;
+  padding: 0.85rem;
+  font-size: 1rem;
+  font-weight: 600;
+  background: #0A2540; /* Base */
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.feedback-btn:hover {
+  background: #FACC15; /* Accent */
+  color: #0A2540;
+  box-shadow: 0 4px 12px rgba(250, 204, 21, 0.4);
+}
+
+/* Add subtle accent underlines for inputs */
+.form-group input:focus,
+.form-group textarea:focus {
+  border-bottom: 2px solid #FACC15;
+}

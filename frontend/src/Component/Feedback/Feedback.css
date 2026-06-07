@@ -1,0 +1,80 @@
+/* Feedback.css */
+
+/* Page background */
+body {
+  background-color: #e8f5e9;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* Task display container */
+.task-card {
+  background-color: #ffffff;
+  border-left: 6px solid #2e7d32; /* 60% border accent */
+  padding: 20px;
+  margin: 20px auto;
+  max-width: 600px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+}
+
+/* Heading */
+.task-card h2 {
+  color: #2e7d32; /* 60% title color */
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+/* Labels */
+.task-card p {
+  font-size: 16px;
+  margin: 10px 0;
+  color: #333;
+}
+
+.task-card strong {
+  color: #2e7d32; /* 60% label highlight */
+}
+
+/* Add spacing between buttons */
+.task-card a {
+  margin-right: 10px;
+}
+
+.btn-container {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.update-btn {
+  background-color: transparent;
+  border: 2px solid #d6b006;
+  color: #d6b006;
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.update-btn:hover {
+  background-color: #d6b006;
+  color: #fff;
+}
+
+.delete-btn {
+  background: transparent;
+  border: 2px solid #c62828;
+  color: #c62828;
+  padding: 8px 12px;
+  border-radius: 6px;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.delete-btn:hover {
+  background: #c62828;
+  color: #fff;
+}

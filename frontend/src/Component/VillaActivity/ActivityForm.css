@@ -1,0 +1,13 @@
+form input,
+form textarea,
+form button {
+  display: block;          /* ekak yata ekak wena widiyata */
+  margin-bottom: 10px;     /* inputs walata space */
+  padding: 8px;            /* input wala padding */
+  width: 100%;             /* full width ganna */
+  box-sizing: border-box;  /* padding/border nisa layout mathak wenna */
+}
+
+form textarea {
+  min-height: 80px; /* description box ekata height ekak denna */
+}

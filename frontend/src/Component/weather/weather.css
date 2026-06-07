@@ -1,0 +1,129 @@
+:root {
+  --primary: #388e3c;        /* Forest Green */
+  --secondary: #f1f8e9;      /* Light Lime Background */
+  --accent: #aed581;         /* Soft Lime Green */
+  --text-dark: #2e2e2e;      /* Dark Gray for text */
+  --text-light: #ffffff;     /* White text */
+  --warning: #d32f2f;        /* Rich Red for errors */
+  --info: #64b5f6;           /* Sky Blue for info badge */
+}
+
+
+/* 🌤️ Weather Card - Wider */
+.weather-card {
+  width: 90vw;                         /* 🔥 Full-width look */
+  max-width: 500px;                   /* Limit to avoid stretching too much */
+  margin: 80px auto 40px auto;
+  background-color: var(--secondary);
+  border-radius: 20px;
+  padding: 32px;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.12);
+  font-family: 'Segoe UI', sans-serif;
+  transition: all 0.3s ease-in-out;
+}
+
+.weather-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.15);
+}
+
+/* 🔷 Header */
+.weather-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.weather-header h2 {
+  font-size: 1.8rem;
+  color: var(--primary);
+  font-weight: 700;
+}
+
+.badge {
+  padding: 4px 12px;
+  border-radius: 14px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+}
+
+.badge.live {
+  background-color: var(--info);
+  color: var(--text-light);
+}
+
+.badge.cache {
+  background-color: #cfd8dc;
+  color: #37474f;
+}
+
+/* 💨 Content */
+.weather-content {
+  display: flex;
+  align-items: center;
+  gap: 48px; /* more space between icon and text */
+  flex-wrap: wrap;
+}
+
+.weather-icon {
+  width: 120px;
+  height: 120px;
+}
+
+.weather-details {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.temp {
+  font-size: 3rem;
+  font-weight: bold;
+  color: var(--primary);
+}
+
+.desc {
+  font-size: 1.4rem;
+  color: var(--text-dark);
+  text-transform: capitalize;
+}
+
+.wind {
+  font-size: 1.1rem;
+  color: #444;
+}
+
+/* 📅 Footer */
+.weather-footer {
+  margin-top: 24px;
+  font-size: 0.9rem;
+  color: #666;
+  text-align: right;
+}
+
+/* ❌ Error States */
+.weather-card.error {
+  border-left: 6px solid var(--warning);
+  background-color: #ffebee;
+  color: #c62828;
+  text-align: center;
+}
+
+.weather-card.error button {
+  margin-top: 16px;
+  background-color: var(--warning);
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 1rem;
+}
+
+.weather-card.error button:hover {
+  background-color: #b71c1c;
+}

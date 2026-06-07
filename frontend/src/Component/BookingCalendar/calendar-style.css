@@ -1,0 +1,28 @@
+/* calendar-style.css */
+.react-calendar {
+  width: 100%;
+  border: 1px solid #dcdcdc;
+  border-radius: 8px;
+  padding: 12px;
+  background: #ffffff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.react-calendar__tile--booked {
+  background: #0a2540;
+  color: white;
+  font-weight: bold;
+  border-radius: 8px;
+}
+
+.react-calendar__tile:enabled:hover {
+  background: #facc15;
+  color: #0a2540;
+  border-radius: 8px;
+}
+
+.react-calendar__tile--active {
+  background: #163d6a;
+  color: #fff;
+  border-radius: 8px;
+}
